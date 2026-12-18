@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">FunFline</string>
+    <string name="app_tagline">Koleksi Game Offline Seru • Gratis • Tanpa Iklan</string>
+    <string name="badge_offline_free">Offline &amp; Online • Tanpa Iklan</string>
+    <string name="filter_all">Semua (5)</string>
+    <string name="filter_solo">1 Pemain</string>
+    <string name="filter_versus">2 Pemain / Bot</string>
+    <string name="action_play">Mainkan</string>
+    <string name="action_back">Kembali</string>
+    <string name="action_restart">Main Lagi</string>
+    <string name="action_hint">Bantuan</string>
+    <string name="action_undo">Undo</string>
+    <string name="mode_2p">2 Pemain</string>
+    <string name="mode_bot">Lawan Bot</string>
+    <string name="game_billiard_title">8-Ball Offline</string>
+    <string name="game_billiard_desc">Billiard 2D realistis dengan fisika tumbukan halus, bola-in-hand, dan Bot cerdas.</string>
+    <string name="game_chess_title">Chess Offline</string>
+    <string name="game_chess_desc">Catur lengkap dengan rokade, en passant, promosi pion, dan AI Minimax.</string>
+    <string name="game_hangfline_title">Hangfline</string>
+    <string name="game_hangfline_desc">Tebak kata sebelum gambar orang lidi di tiang gantungan selesai terbentuk!</string>
+    <string name="game_tictactoe_title">Tic Tac Toe Offline</string>
+    <string name="game_tictactoe_desc">Duel klasik 3x3 bergaya neon. Main berdua atau tantang Bot tak terkalahkan.</string>
+    <string name="game_burnword_title">BurnWord Offline</string>
+    <string name="game_burnword_desc">Salah huruf api membesar hingga meledak! Benar semua, api padam dan hilang.</string>
+</resources>

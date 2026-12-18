@@ -1,0 +1,6 @@
+{
+  "name": "FunFline",
+  "description": "Koleksi game offline seru dalam mode lanskap: 8-Ball Billiard, Catur, Hangfline, Tic Tac Toe, dan BurnWord. Gratis dan tanpa iklan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

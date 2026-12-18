@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- White Gamepad Body centered inside 66dp safe zone -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M34,40 C26,40 22,47 22,54 C22,61 26,68 34,68 C39,68 42,64 46,64 L62,64 C66,64 69,68 74,68 C82,68 86,61 86,54 C86,47 82,40 74,40 C69,40 66,43 62,43 L46,43 C42,43 39,40 34,40 Z" />
+    <!-- Dark D-Pad -->
+    <path
+        android:fillColor="#211942"
+        android:pathData="M37,48.5 A1.5,1.5 0 0,1 40,48.5 L40,52.5 L44,52.5 A1.5,1.5 0 0,1 44,55.5 L40,55.5 L40,59.5 A1.5,1.5 0 0,1 37,59.5 L37,55.5 L33,55.5 A1.5,1.5 0 0,1 33,52.5 L37,52.5 Z" />
+    <!-- Purple Action Button -->
+    <path
+        android:fillColor="#6D5DF6"
+        android:pathData="M61,54 m-3.6,0 a3.6,3.6 0 1,0 7.2,0 a3.6,3.6 0 1,0 -7.2,0" />
+    <!-- Pink Action Button -->
+    <path
+        android:fillColor="#F052A8"
+        android:pathData="M71,54 m-3.6,0 a3.6,3.6 0 1,0 7.2,0 a3.6,3.6 0 1,0 -7.2,0" />
+</vector>
